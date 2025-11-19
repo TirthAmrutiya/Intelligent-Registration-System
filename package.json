@@ -1,0 +1,19 @@
+{
+  "dependencies": {
+    "puppeteer": "^24.30.0"
+  },
+  "name": "tirth-amrutiya_-parul-university_2203051050586",
+  "version": "1.0.0",
+  "description": "- **Operating System**: Windows 11\r - **Browser**: Chrome (via Puppeteer automation)\r - **Viewport**: 900x600 pixels\r - **Form URL**: file:///d:/STUDY/PROJECTS/Tirth%20Amrutiya_%20Parul%20University_2203051050586/index.html\r - **Test Date**: [Current Date]\r - **Tester**: BLACKBOXAI",
+  "main": "script.js",
+  "devDependencies": {
+    "@playwright/test": "^1.56.1"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
